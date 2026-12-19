@@ -1,0 +1,4 @@
+You can install the Git CLI on Windows using the built-in Windows Package Manager (winget) or the official standalone installer.
+Note: If you are looking for the GitHub CLI (gh) to manage pull requests and issues rather than standard Git, you can grab it from the GitHub CLI site.)
+
+
