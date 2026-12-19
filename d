@@ -1,0 +1,1 @@
+people store, track, review, and collaborate on code using the Git version control system. Think of it as Google Drive for software projects, except it remembers every edit, lets teams branch off to test ideas safely
