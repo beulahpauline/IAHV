@@ -1,0 +1,1 @@
+onfigure key prompts. You can safely accept the default recommendations for almost every screen, though two settings are worth checking:• Default editor. Switch from the default Vim to a friendlier editor like Visual Studio Code or Notepad if you aren't familiar with terminal editors.
